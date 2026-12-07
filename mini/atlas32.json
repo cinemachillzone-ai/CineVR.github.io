@@ -1,30 +1,30 @@
 {
-  "version": "2026-12-02T12:00:05Z",
-  "generado": "2026-12-02T12:00:05Z",
+  "version": "2026-12-07T12:00:07Z",
+  "generado": "2026-12-07T12:00:07Z",
   "items": [
     {
       "puesto": 1,
       "itemId": "movie_688",
       "seccion": "top",
-      "plays": 2378
+      "plays": 2471
     },
     {
       "puesto": 2,
       "itemId": "movie_401",
       "seccion": "top",
-      "plays": 1746
+      "plays": 1759
     },
     {
       "puesto": 3,
       "itemId": "movie_129",
       "seccion": "top",
-      "plays": 1289
+      "plays": 1300
     },
     {
       "puesto": 4,
       "itemId": "movie_361",
       "seccion": "top",
-      "plays": 1218
+      "plays": 1220
     },
     {
       "puesto": 5,
@@ -36,25 +36,25 @@
       "puesto": 6,
       "itemId": "movie_708",
       "seccion": "top",
-      "plays": 622
+      "plays": 677
     },
     {
       "puesto": 7,
       "itemId": "movie_689",
       "seccion": "top",
-      "plays": 620
+      "plays": 648
     },
     {
       "puesto": 8,
       "itemId": "movie_529",
       "seccion": "top",
-      "plays": 577
+      "plays": 584
     },
     {
       "puesto": 9,
       "itemId": "series_189",
       "seccion": "top",
-      "plays": 3411
+      "plays": 3459
     },
     {
       "puesto": 10,
@@ -66,31 +66,31 @@
       "puesto": 11,
       "itemId": "series_199",
       "seccion": "top",
-      "plays": 1729
+      "plays": 1794
     },
     {
       "puesto": 12,
       "itemId": "series_038",
       "seccion": "top",
-      "plays": 1379
+      "plays": 1393
     },
     {
       "puesto": 13,
       "itemId": "series_192",
       "seccion": "top",
-      "plays": 1301
+      "plays": 1382
     },
     {
       "puesto": 14,
       "itemId": "series_219",
       "seccion": "top",
-      "plays": 989
+      "plays": 1040
     },
     {
       "puesto": 15,
       "itemId": "series_196",
       "seccion": "top",
-      "plays": 982
+      "plays": 1011
     },
     {
       "puesto": 16,
@@ -100,49 +100,49 @@
     },
     {
       "puesto": 17,
-      "itemId": "movie_780",
+      "itemId": "movie_788",
       "seccion": "recomendado",
       "plays": 0
     },
     {
       "puesto": 18,
-      "itemId": "movie_779",
+      "itemId": "movie_787",
       "seccion": "recomendado",
       "plays": 0
     },
     {
       "puesto": 19,
-      "itemId": "movie_778",
+      "itemId": "movie_786",
       "seccion": "recomendado",
       "plays": 0
     },
     {
       "puesto": 20,
-      "itemId": "movie_777",
+      "itemId": "movie_785",
       "seccion": "recomendado",
       "plays": 0
     },
     {
       "puesto": 21,
-      "itemId": "movie_776",
+      "itemId": "movie_784",
       "seccion": "recomendado",
       "plays": 0
     },
     {
       "puesto": 22,
-      "itemId": "movie_775",
+      "itemId": "movie_783",
       "seccion": "recomendado",
       "plays": 0
     },
     {
       "puesto": 23,
-      "itemId": "movie_774",
+      "itemId": "movie_782",
       "seccion": "recomendado",
       "plays": 0
     },
     {
       "puesto": 24,
-      "itemId": "movie_773",
+      "itemId": "movie_781",
       "seccion": "recomendado",
       "plays": 0
     },
@@ -150,7 +150,7 @@
       "puesto": 25,
       "itemId": "series_224",
       "seccion": "recomendado",
-      "plays": 387
+      "plays": 423
     },
     {
       "puesto": 26,
