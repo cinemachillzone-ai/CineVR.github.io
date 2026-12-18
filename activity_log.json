@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-08-01T22:13:24.987Z",
-    "actor": "seanf",
-    "action": "INJECT_MOVIE",
-    "target": "movie_535",
-    "title": "La Bella y la Bestia : El mundo mágico de Bella"
-  },
-  {
     "ts": "2026-08-01T22:14:23.737Z",
     "actor": "seanf",
     "action": "INJECT_MOVIE",
@@ -3771,5 +3764,12 @@
     "action": "INJECT_MOVIE",
     "target": "movie_811",
     "title": "Viene y va"
+  },
+  {
+    "ts": "2026-12-18T10:25:07.129Z",
+    "actor": "seanf",
+    "action": "INJECT_MOVIE",
+    "target": "movie_812",
+    "title": "La Bamba"
   }
 ]
