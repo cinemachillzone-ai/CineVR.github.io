@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-07-31T04:04:56.505Z",
-    "actor": "seanf",
-    "action": "INJECT_MOVIE",
-    "target": "movie_509",
-    "title": "Hércules"
-  },
-  {
     "ts": "2026-07-31T04:06:08.843Z",
     "actor": "seanf",
     "action": "INJECT_MOVIE",
@@ -3765,5 +3758,12 @@
     "action": "INJECT_MOVIE",
     "target": "movie_788",
     "title": "Mi villano favorito 3"
+  },
+  {
+    "ts": "2026-12-18T02:45:02.103Z",
+    "actor": "seanf",
+    "action": "INJECT_MOVIE",
+    "target": "movie_789",
+    "title": "Como el Grinch robó la Navidad"
   }
 ]
