@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-07-31T04:07:06.553Z",
-    "actor": "seanf",
-    "action": "INJECT_MOVIE",
-    "target": "movie_511",
-    "title": "Enredados"
-  },
-  {
     "ts": "2026-07-31T04:10:35.117Z",
     "actor": "seanf",
     "action": "INJECT_MOVIE",
@@ -3765,5 +3758,12 @@
     "action": "INJECT_MOVIE",
     "target": "movie_790",
     "title": "Clayface"
+  },
+  {
+    "ts": "2026-12-18T09:09:28.753Z",
+    "actor": "seanf",
+    "action": "INJECT_MOVIE",
+    "target": "movie_791",
+    "title": "El Grinch"
   }
 ]
