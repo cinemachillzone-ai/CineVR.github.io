@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-07-31T04:12:45.577Z",
-    "actor": "seanf",
-    "action": "INJECT_MOVIE",
-    "target": "movie_514",
-    "title": "Los increíbles"
-  },
-  {
     "ts": "2026-07-31T04:13:30.230Z",
     "actor": "seanf",
     "action": "INJECT_MOVIE",
@@ -3765,5 +3758,12 @@
     "action": "INJECT_MOVIE",
     "target": "movie_793",
     "title": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short"
+  },
+  {
+    "ts": "2026-12-18T09:16:22.800Z",
+    "actor": "seanf",
+    "action": "INJECT_MOVIE",
+    "target": "movie_794",
+    "title": "El Grinch"
   }
 ]
