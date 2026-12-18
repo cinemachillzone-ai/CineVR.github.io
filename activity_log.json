@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-07-31T04:06:08.843Z",
-    "actor": "seanf",
-    "action": "INJECT_MOVIE",
-    "target": "movie_510",
-    "title": "Un viaje increíble"
-  },
-  {
     "ts": "2026-07-31T04:07:06.553Z",
     "actor": "seanf",
     "action": "INJECT_MOVIE",
@@ -3765,5 +3758,12 @@
     "action": "INJECT_MOVIE",
     "target": "movie_789",
     "title": "Como el Grinch robó la Navidad"
+  },
+  {
+    "ts": "2026-12-18T05:08:28.367Z",
+    "actor": "seanf",
+    "action": "INJECT_MOVIE",
+    "target": "movie_790",
+    "title": "Clayface"
   }
 ]
