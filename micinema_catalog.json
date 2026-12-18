@@ -245324,18 +245324,31 @@
     {
       "id": "series_225",
       "type": "series",
-      "title": "31min",
-      "description": "",
-      "duration": "",
-      "rating": "",
+      "title": "31 Minutos",
+      "description": "Parodia de los noticiarios de televisión conducida por Tulio Triviño, un presentador vanidoso y distraído, junto a su disparatado equipo de títeres: Juan Carlos Bodoque, Juanín Juan Harry, Policarpo Avendaño y Mario Hugo. Entre notas absurdas, encuestas callejeras y el famoso Ranking Top, el programa se mete constantemente en situaciones caóticas.",
+      "duration": "30 min",
+      "rating": "PG-13",
       "quality": "HD",
       "section": "catalog",
-      "year": 0,
-      "releaseDate": "",
-      "genres": [],
-      "cast": [],
-      "director": "",
-      "recommended": "",
+      "year": 2003,
+      "releaseDate": "2003-03-15",
+      "genres": [
+        "Comedy",
+        "Animation",
+        "Music"
+      ],
+      "cast": [
+        "Pedro Peirano",
+        "Álvaro Díaz",
+        "Daniel Castro",
+        "Rodrigo Salinas",
+        "Patricio Díaz",
+        "Alejandra Dueñas",
+        "Francisco Schultz",
+        "Lorena Penjean"
+      ],
+      "director": "Álvaro Díaz, Pedro Peirano",
+      "recommended": "Recomendado 90%",
       "languages": [
         "language_Spanish"
       ],
@@ -246091,7 +246104,7 @@
         }
       ],
       "createdAt": "2026-12-18T09:45:10.377Z",
-      "updatedAt": "2026-12-18T09:53:24.867Z",
+      "updatedAt": "2026-12-18T10:00:04.123Z",
       "addedAt": "2026-12-18T09:45:10.377Z",
       "addedBy": "seanf"
     }
