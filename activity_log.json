@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-07-31T04:19:43.803Z",
-    "actor": "seanf",
-    "action": "INJECT_MOVIE",
-    "target": "movie_521",
-    "title": "Bichos: Una Aventura en Miniatura"
-  },
-  {
     "ts": "2026-07-31T04:21:23.708Z",
     "actor": "seanf",
     "action": "INJECT_MOVIE",
@@ -3765,5 +3758,14 @@
     "action": "INJECT_MOVIE",
     "target": "movie_800",
     "title": "Un mal día"
+  },
+  {
+    "ts": "2026-12-18T09:45:51.568Z",
+    "actor": "seanf",
+    "action": "INJECT_SERIES",
+    "target": "series_225",
+    "title": "31min",
+    "season": 1,
+    "episodes": 21
   }
 ]
