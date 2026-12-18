@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-08-01T22:28:20.613Z",
-    "actor": "seanf",
-    "action": "INJECT_MOVIE",
-    "target": "movie_544",
-    "title": "Una Chihuahua de Beverly Hills 3: ¡Viva la Fiesta!"
-  },
-  {
     "ts": "2026-08-01T22:29:15.888Z",
     "actor": "seanf",
     "action": "INJECT_MOVIE",
@@ -3771,5 +3764,12 @@
     "action": "INJECT_MOVIE",
     "target": "movie_821",
     "title": "Socios y Sabuesos"
+  },
+  {
+    "ts": "2026-12-18T10:54:33.431Z",
+    "actor": "seanf",
+    "action": "INJECT_MOVIE",
+    "target": "movie_822",
+    "title": "La marca de la horca"
   }
 ]
