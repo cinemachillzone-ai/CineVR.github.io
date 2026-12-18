@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-08-01T21:48:44.027Z",
-    "actor": "seanf",
-    "action": "INJECT_MOVIE",
-    "target": "movie_528",
-    "title": "101 dálmatas II: Una aventura en Londres"
-  },
-  {
     "ts": "2026-08-01T21:50:11.315Z",
     "actor": "seanf",
     "action": "INJECT_MOVIE",
@@ -3771,5 +3764,12 @@
     "action": "INJECT_MOVIE",
     "target": "movie_804",
     "title": "El vínculo"
+  },
+  {
+    "ts": "2026-12-18T10:08:18.777Z",
+    "actor": "seanf",
+    "action": "INJECT_MOVIE",
+    "target": "movie_805",
+    "title": "Ser Heumann"
   }
 ]
