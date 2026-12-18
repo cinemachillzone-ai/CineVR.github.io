@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-07-31T04:26:22.234Z",
-    "actor": "seanf",
-    "action": "INJECT_MOVIE",
-    "target": "movie_524",
-    "title": "Dumbo"
-  },
-  {
     "ts": "2026-07-31T04:27:26.601Z",
     "actor": "seanf",
     "action": "INJECT_MOVIE",
@@ -3770,5 +3763,13 @@
     "action": "INJECT_MOVIE",
     "target": "movie_801",
     "title": "El deseo de Navidad de Ángela"
+  },
+  {
+    "ts": "2026-12-18T10:00:34.482Z",
+    "actor": "seanf",
+    "action": "EDIT_SERIES",
+    "target": "series_225",
+    "title": "31 Minutos",
+    "eps_changed": 0
   }
 ]
