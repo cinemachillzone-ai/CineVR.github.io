@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-08-01T22:16:58.380Z",
-    "actor": "seanf",
-    "action": "INJECT_MOVIE",
-    "target": "movie_538",
-    "title": "El rey león"
-  },
-  {
     "ts": "2026-08-01T22:18:06.408Z",
     "actor": "seanf",
     "action": "INJECT_MOVIE",
@@ -3771,5 +3764,12 @@
     "action": "INJECT_MOVIE",
     "target": "movie_814",
     "title": "Permafrost"
+  },
+  {
+    "ts": "2026-12-18T10:32:44.636Z",
+    "actor": "seanf",
+    "action": "INJECT_MOVIE",
+    "target": "movie_815",
+    "title": "Cómo robar un banco"
   }
 ]
