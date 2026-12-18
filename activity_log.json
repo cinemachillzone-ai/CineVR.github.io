@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-08-01T22:15:37.867Z",
-    "actor": "seanf",
-    "action": "INJECT_MOVIE",
-    "target": "movie_537",
-    "title": "El rey león II: El reino de Simba"
-  },
-  {
     "ts": "2026-08-01T22:16:58.380Z",
     "actor": "seanf",
     "action": "INJECT_MOVIE",
@@ -3771,5 +3764,12 @@
     "action": "INJECT_MOVIE",
     "target": "movie_813",
     "title": "Alta Fidelidad"
+  },
+  {
+    "ts": "2026-12-18T10:30:25.690Z",
+    "actor": "seanf",
+    "action": "INJECT_MOVIE",
+    "target": "movie_814",
+    "title": "Permafrost"
   }
 ]
