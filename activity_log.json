@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-07-31T04:14:41.738Z",
-    "actor": "seanf",
-    "action": "INJECT_MOVIE",
-    "target": "movie_516",
-    "title": "Patoaventuras la película: El tesoro de la lámpara perdida"
-  },
-  {
     "ts": "2026-07-31T04:15:46.426Z",
     "actor": "seanf",
     "action": "INJECT_MOVIE",
@@ -3765,5 +3758,12 @@
     "action": "INJECT_MOVIE",
     "target": "movie_795",
     "title": "La Navidad de Ángela"
+  },
+  {
+    "ts": "2026-12-18T09:22:02.211Z",
+    "actor": "seanf",
+    "action": "INJECT_MOVIE",
+    "target": "movie_796",
+    "title": "Un Equipo de Campeones"
   }
 ]
