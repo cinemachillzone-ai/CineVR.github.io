@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-08-01T22:08:53.289Z",
-    "actor": "seanf",
-    "action": "INJECT_MOVIE",
-    "target": "movie_533",
-    "title": "George de la Selva 2"
-  },
-  {
     "ts": "2026-08-01T22:12:03.905Z",
     "actor": "seanf",
     "action": "INJECT_MOVIE",
@@ -3771,5 +3764,12 @@
     "action": "INJECT_MOVIE",
     "target": "movie_809",
     "title": "Joe contra el volcán"
+  },
+  {
+    "ts": "2026-12-18T10:20:53.896Z",
+    "actor": "seanf",
+    "action": "INJECT_MOVIE",
+    "target": "movie_810",
+    "title": "Mickey y sus amigos juntos otra Navidad"
   }
 ]
