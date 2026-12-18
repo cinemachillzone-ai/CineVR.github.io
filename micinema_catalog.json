@@ -245962,10 +245962,136 @@
               "updatedAt": "2026-12-18T09:52:13.913Z"
             }
           ]
+        },
+        {
+          "number": 4,
+          "episodes": [
+            {
+              "id": "s04e01",
+              "slotId": "ep_7811",
+              "title": "Capítulo 1",
+              "links": {
+                "default": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E01/master.m3u8",
+                "language_Spanish": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E01/master.m3u8"
+              },
+              "master_url": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E01/master.m3u8",
+              "updatedAt": "2026-12-18T09:53:24.867Z"
+            },
+            {
+              "id": "s04e02",
+              "slotId": "ep_7812",
+              "title": "Capítulo 2",
+              "links": {
+                "default": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E02/master.m3u8",
+                "language_Spanish": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E02/master.m3u8"
+              },
+              "master_url": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E02/master.m3u8",
+              "updatedAt": "2026-12-18T09:53:24.867Z"
+            },
+            {
+              "id": "s04e03",
+              "slotId": "ep_7813",
+              "title": "Capítulo 3",
+              "links": {
+                "default": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E03/master.m3u8",
+                "language_Spanish": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E03/master.m3u8"
+              },
+              "master_url": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E03/master.m3u8",
+              "updatedAt": "2026-12-18T09:53:24.867Z"
+            },
+            {
+              "id": "s04e04",
+              "slotId": "ep_7814",
+              "title": "Capítulo 4",
+              "links": {
+                "default": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E04/master.m3u8",
+                "language_Spanish": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E04/master.m3u8"
+              },
+              "master_url": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E04/master.m3u8",
+              "updatedAt": "2026-12-18T09:53:24.867Z"
+            },
+            {
+              "id": "s04e05",
+              "slotId": "ep_7815",
+              "title": "Capítulo 5",
+              "links": {
+                "default": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E05/master.m3u8",
+                "language_Spanish": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E05/master.m3u8"
+              },
+              "master_url": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E05/master.m3u8",
+              "updatedAt": "2026-12-18T09:53:24.867Z"
+            },
+            {
+              "id": "s04e06",
+              "slotId": "ep_7816",
+              "title": "Capítulo 6",
+              "links": {
+                "default": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E06/master.m3u8",
+                "language_Spanish": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E06/master.m3u8"
+              },
+              "master_url": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E06/master.m3u8",
+              "updatedAt": "2026-12-18T09:53:24.867Z"
+            },
+            {
+              "id": "s04e07",
+              "slotId": "ep_7817",
+              "title": "Capítulo 7",
+              "links": {
+                "default": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E07/master.m3u8",
+                "language_Spanish": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E07/master.m3u8"
+              },
+              "master_url": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E07/master.m3u8",
+              "updatedAt": "2026-12-18T09:53:24.867Z"
+            },
+            {
+              "id": "s04e09",
+              "slotId": "ep_7818",
+              "title": "Capítulo 9",
+              "links": {
+                "default": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E09/master.m3u8",
+                "language_Spanish": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E09/master.m3u8"
+              },
+              "master_url": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E09/master.m3u8",
+              "updatedAt": "2026-12-18T09:53:24.867Z"
+            },
+            {
+              "id": "s04e10",
+              "slotId": "ep_7819",
+              "title": "Capítulo 10",
+              "links": {
+                "default": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E10/master.m3u8",
+                "language_Spanish": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E10/master.m3u8"
+              },
+              "master_url": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E10/master.m3u8",
+              "updatedAt": "2026-12-18T09:53:24.867Z"
+            },
+            {
+              "id": "s04e11",
+              "slotId": "ep_7820",
+              "title": "Capítulo 11",
+              "links": {
+                "default": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E11/master.m3u8",
+                "language_Spanish": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E11/master.m3u8"
+              },
+              "master_url": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E11/master.m3u8",
+              "updatedAt": "2026-12-18T09:53:24.867Z"
+            },
+            {
+              "id": "s04e12",
+              "slotId": "ep_7821",
+              "title": "Capítulo 12",
+              "links": {
+                "default": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E12/master.m3u8",
+                "language_Spanish": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E12/master.m3u8"
+              },
+              "master_url": "https://cdn.yutopiaforge.com/cdn/bunny_migracion/Series/31min/T4/31minS04E12/master.m3u8",
+              "updatedAt": "2026-12-18T09:53:24.867Z"
+            }
+          ]
         }
       ],
       "createdAt": "2026-12-18T09:45:10.377Z",
-      "updatedAt": "2026-12-18T09:52:13.913Z",
+      "updatedAt": "2026-12-18T09:53:24.867Z",
       "addedAt": "2026-12-18T09:45:10.377Z",
       "addedBy": "seanf"
     }
