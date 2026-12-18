@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-08-01T22:08:01.266Z",
-    "actor": "seanf",
-    "action": "INJECT_MOVIE",
-    "target": "movie_532",
-    "title": "Frozen: Una Aventura Congelada"
-  },
-  {
     "ts": "2026-08-01T22:08:53.289Z",
     "actor": "seanf",
     "action": "INJECT_MOVIE",
@@ -3771,5 +3764,12 @@
     "action": "INJECT_MOVIE",
     "target": "movie_808",
     "title": "Por siempre cenicienta: Una historia de amor"
+  },
+  {
+    "ts": "2026-12-18T10:17:48.132Z",
+    "actor": "seanf",
+    "action": "INJECT_MOVIE",
+    "target": "movie_809",
+    "title": "Joe contra el volcán"
   }
 ]
