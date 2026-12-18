@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-08-01T22:06:56.092Z",
-    "actor": "seanf",
-    "action": "INJECT_MOVIE",
-    "target": "movie_531",
-    "title": "El rey león"
-  },
-  {
     "ts": "2026-08-01T22:08:01.266Z",
     "actor": "seanf",
     "action": "INJECT_MOVIE",
@@ -3771,5 +3764,12 @@
     "action": "INJECT_MOVIE",
     "target": "movie_807",
     "title": "La galerista"
+  },
+  {
+    "ts": "2026-12-18T10:15:34.567Z",
+    "actor": "seanf",
+    "action": "INJECT_MOVIE",
+    "target": "movie_808",
+    "title": "Por siempre cenicienta: Una historia de amor"
   }
 ]
