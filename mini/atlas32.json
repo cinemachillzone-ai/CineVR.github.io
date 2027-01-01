@@ -1,102 +1,102 @@
 {
-  "version": "2026-12-18T12:00:06Z",
-  "generado": "2026-12-18T12:00:06Z",
+  "version": "2027-01-01T12:00:06Z",
+  "generado": "2027-01-01T12:00:06Z",
   "items": [
     {
       "puesto": 1,
       "itemId": "movie_688",
       "seccion": "top",
-      "plays": 2520
+      "plays": 2597
     },
     {
       "puesto": 2,
       "itemId": "movie_401",
       "seccion": "top",
-      "plays": 1824
+      "plays": 1868
     },
     {
       "puesto": 3,
       "itemId": "movie_129",
       "seccion": "top",
-      "plays": 1322
+      "plays": 1357
     },
     {
       "puesto": 4,
       "itemId": "movie_361",
       "seccion": "top",
-      "plays": 1229
+      "plays": 1270
     },
     {
       "puesto": 5,
       "itemId": "movie_465",
       "seccion": "top",
-      "plays": 1218
+      "plays": 1231
     },
     {
       "puesto": 6,
       "itemId": "movie_708",
       "seccion": "top",
-      "plays": 835
+      "plays": 955
     },
     {
       "puesto": 7,
       "itemId": "movie_689",
       "seccion": "top",
-      "plays": 692
+      "plays": 734
     },
     {
       "puesto": 8,
       "itemId": "movie_529",
       "seccion": "top",
-      "plays": 594
+      "plays": 640
     },
     {
       "puesto": 9,
       "itemId": "series_189",
       "seccion": "top",
-      "plays": 3550
+      "plays": 3681
     },
     {
       "puesto": 10,
       "itemId": "series_199",
       "seccion": "top",
-      "plays": 1954
+      "plays": 2184
     },
     {
       "puesto": 11,
       "itemId": "series_084",
       "seccion": "top",
-      "plays": 1941
+      "plays": 1947
     },
     {
       "puesto": 12,
       "itemId": "series_192",
       "seccion": "top",
-      "plays": 1509
+      "plays": 1735
     },
     {
       "puesto": 13,
       "itemId": "series_038",
       "seccion": "top",
-      "plays": 1408
+      "plays": 1419
     },
     {
       "puesto": 14,
-      "itemId": "series_219",
+      "itemId": "series_196",
       "seccion": "top",
-      "plays": 1202
+      "plays": 1260
     },
     {
       "puesto": 15,
-      "itemId": "series_196",
+      "itemId": "series_219",
       "seccion": "top",
-      "plays": 1090
+      "plays": 1256
     },
     {
       "puesto": 16,
       "itemId": "series_027",
       "seccion": "top",
-      "plays": 774
+      "plays": 862
     },
     {
       "puesto": 17,
@@ -156,7 +156,7 @@
       "puesto": 26,
       "itemId": "series_224",
       "seccion": "recomendado",
-      "plays": 558
+      "plays": 673
     },
     {
       "puesto": 27,
@@ -168,7 +168,7 @@
       "puesto": 28,
       "itemId": "series_222",
       "seccion": "recomendado",
-      "plays": 0
+      "plays": 215
     },
     {
       "puesto": 29,
